@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Блокові та інлайнові елементи</title>
+    <link rel="stylesheet" href="css/base.css">
+    <style>
+        div.block {
+            border: 1px solid #000;
+            padding: 10px;
+            margin-bottom: 10px;
+            background: #ffe8cc;
+        }
+
+        span.inline {
+            color: #d9480f;
+            font-weight: bold;
+            background: #fff3bf;
+        }
+    </style>
+</head>
+<body>
+<h1>Робота з блоковими та інлайновими елементами</h1>
+
+<div class="block">
+    Це <strong>блоковий</strong> елемент &lt;div&gt;. Він займає всю ширину.
+</div>
+
+<div class="block">
+    Ще один блоковий елемент. У ньому є
+    <span class="inline">інлайновий елемент &lt;span&gt;</span>,
+    який не переноситься на новий рядок.
+</div>
+
+<p class="example-block">
+    Параграф &lt;p&gt; теж є блоковим елементом.  
+    Усередині нього можна розміщувати
+    <span class="inline">інлайнові елементи</span> в тексті.
+</p>
+
+</body>
+</html>

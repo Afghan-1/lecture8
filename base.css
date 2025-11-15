@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.example-block {
+    border: 1px solid #333;
+    padding: 10px;
+    margin: 5px 0;
+    background: #f2f2f2;
+}
+
+.box {
+    padding: 10px;
+    margin: 5px;
+    background: #d0ebff;
+    border: 1px solid #339af0;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}

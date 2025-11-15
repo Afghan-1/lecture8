@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Overflow</title>
+    <link rel="stylesheet" href="css/base.css">
+    <style>
+        .overflow-container {
+            width: 250px;
+            height: 120px;
+            border: 2px solid #000;
+            margin-bottom: 20px;
+            padding: 5px;
+        }
+        .visible { overflow: visible; }
+        .hidden  { overflow: hidden; }
+        .scroll  { overflow: scroll; }
+        .auto    { overflow: auto; }
+    </style>
+</head>
+<body>
+<h1>Експерименти з overflow</h1>
+
+<div class="overflow-container visible">
+    <strong>overflow: visible</strong><br>
+    Дуже довгий текст, який виходить за межі контейнера.  
+    Він просто вилазить назовні…
+</div>
+
+<div class="overflow-container hidden">
+    <strong>overflow: hidden</strong><br>
+    Дуже довгий текст, який виходить за межі контейнера,
+    але зайва частина ховається.
+</div>
+
+<div class="overflow-container scroll">
+    <strong>overflow: scroll</strong><br>
+    Дуже довгий текст, який виходить за межі контейнера,
+    і з’являються смужки прокрутки.
+</div>
+
+<div class="overflow-container auto">
+    <strong>overflow: auto</strong><br>
+    Дуже довгий текст, де смужки з’являються лише коли це потрібно.
+</div>
+
+</body>
+</html>

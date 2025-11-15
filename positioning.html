@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Позиціонування елементів</title>
+    <link rel="stylesheet" href="css/base.css">
+    <style>
+        .demo-area {
+            position: relative;
+            height: 250px;
+            border: 1px dashed #868e96;
+            margin-bottom: 40px;
+        }
+
+        .box-pos {
+            width: 100px;
+            height: 60px;
+            padding: 5px;
+            background: #ffd8a8;
+            border: 1px solid #e8590c;
+        }
+
+        .static-box { /* за замовчуванням */
+            position: static;
+        }
+
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 20px;
+            background: #d8f5a2;
+        }
+
+        .absolute-box {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: #a5d8ff;
+        }
+
+        .fixed-box {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: #ff8787;
+            z-index: 1000;
+        }
+
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            background: #b2f2bb;
+            padding: 10px;
+            border: 1px solid #40c057;
+        }
+
+        .long-text {
+            height: 600px;
+            background: linear-gradient(white, #e9ecef);
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+<h1>Позиціонування елементів</h1>
+
+<h2>static, relative, absolute</h2>
+<div class="demo-area">
+    <div class="box-pos static-box">static</div>
+    <div class="box-pos relative-box">relative<br>(зміщений)</div>
+    <div class="box-pos absolute-box">absolute<br>(прив’язаний до краю)</div>
+</div>
+
+<h2>fixed vs sticky</h2>
+
+<div class="fixed-box">
+    fixed — завжди вгорі праворуч<br>(навіть при прокрутці)
+</div>
+
+<div class="sticky-header">
+    sticky — прилипає до верху, коли докрутиш до нього
+</div>
+
+<div class="long-text">
+    Прокрути цю сторінку вниз і подивись, як поводяться елементи
+    з позиціонуванням <code>fixed</code> та <code>sticky</code>.
+</div>
+
+</body>
+</html>

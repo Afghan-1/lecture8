@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Float та clear</title>
+    <link rel="stylesheet" href="css/base.css">
+    <style>
+        .float-box {
+            width: 150px;
+            height: 100px;
+            float: left;
+            margin: 10px;
+            background: #91a7ff;
+            border: 1px solid #364fc7;
+        }
+
+        .cleared {
+            clear: both;
+            background: #ffe3e3;
+            padding: 10px;
+            border: 1px solid #c92a2a;
+        }
+    </style>
+</head>
+<body>
+<h1>Практика з float та clear</h1>
+
+<div class="clearfix">
+    <div class="float-box">Блок 1 (float: left)</div>
+    <div class="float-box">Блок 2 (float: left)</div>
+    <div class="float-box">Блок 3 (float: left)</div>
+</div>
+
+<p>
+    Текст без <code>clear</code> буде «обтікати» ці блоки й може
+    з’являтись праворуч від них.
+</p>
+
+<p class="cleared">
+    А цей параграф має <code>clear: both</code>, тому
+    встає нижче за всі плаваючі елементи.
+</p>
+
+</body>
+</html>
